@@ -1,5 +1,3 @@
-Système d'exploitation - Raspbian - Linux
-
 # Système d'exploitation
 ## Raspbian
 Créez une carte SD Raspbian pour votre Raspberry Pi depuis Windows --> [Lien Site Raspbian-France](http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
