@@ -17,4 +17,4 @@ Rendre le démarrage automatique de VNC server : `sudo systemctl enable vncserve
 ## Linux Debian
 Lien : [Installer Debian pas à pas](https://wiki.debian-fr.xyz/Installer_Debian_pas-%C3%A0-pas)
 
-[[interne|Outils informatique de gestion]]
+[[Outils informatique de gestion|Outils informatique de gestion]]
