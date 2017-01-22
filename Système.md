@@ -4,7 +4,10 @@
 * Formater une carte SD -> [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/) 
 * Graver une image système sur la carte SD -> [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/)
 ### Téléchargement de l'image Raspbian
+***
+
 * Lien -> [Site Raspbian France](http://sourceforge.net/projects/win32diskimager/files/latest/download)
+
 ### Liens avec opérations détaillées
 Créez une carte SD Raspbian pour votre Raspberry Pi depuis Windows --> [Lien Site Raspbian-France](http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
 
