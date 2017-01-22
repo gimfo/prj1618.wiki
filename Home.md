@@ -1,1 +1,1 @@
-Welcome to the prj1618 wiki!
+WIKI Projet GIM 2016 - 2018
