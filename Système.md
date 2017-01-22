@@ -1,5 +1,9 @@
 # Système d'exploitation
-## Raspbian
+## Raspbian - Installation Raspberry
+### Ressources nécessaires : 
+[SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/) 
+[Win32DiskImager](https://sourceforge.net/projects/win32diskimager/)
+### Liens avec opérations détaillées
 Créez une carte SD Raspbian pour votre Raspberry Pi depuis Windows --> [Lien Site Raspbian-France](http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
 
 Installer Raspbian, premier démarrage et configuration --> [Lien](http://raspbian-france.fr/installer-raspbian-premier-demarrage-configuration/)
