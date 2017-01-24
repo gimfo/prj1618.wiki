@@ -1,6 +1,5 @@
 # BIEN DÉMARRER AVEC PYTHON
 > GNU/Linux Magazine n° 122 | décembre 2009 | Olivier Delhomme. Creative Commons	
-> Administration réseau Administration système Web
 
 # 1. LE LANGAGE
 ## 1.1 VERSION
