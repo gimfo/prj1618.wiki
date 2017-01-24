@@ -17,9 +17,10 @@ F pour Franck OURION
 P pour désigner un étudiant, Pxx avec xx comme n° de personne pour désigner une personne
  
 ## Arborescence des centres de coûts et d'activités
-111-01 désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1
+111-01 désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1. On pourrait simplifier par P1 si on sait retrouver par ailleurs l'appartenance de la personne 1 à son n° de binôme, le n° de binôme à son n° d'équipe, et l'équipe à son n° de groupe.
+> Le choix doit être fait après étude de l'arborescence proposée par le logiciel de GMAO et son découpage en atelier-division-secteur.
 
-100-00 désignera le groupe 1, c'est à dire l'ensemble des personnes du groupe 1, l'ensemble des binômes du groupe 1, l'ensemble des équipes du groupe 1.
+100-00 désignera le groupe 1, c'est à dire l'ensemble des personnes du groupe 1, l'ensemble des binômes du groupe 1, l'ensemble des équipes du groupe 1. On pourrait simplifier le codage par G1
 
 000-00 concerne l'ensemble des groupes. C'est à ce niveau que l'enseignant pourra diffuser des informations à l'ensemble des étudiants.
 
