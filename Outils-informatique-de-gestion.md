@@ -3,3 +3,4 @@
 Gestion de code --> Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/introduction-versioning-git/)
 
 ### Fritzing - Conception de schéma électronique IOT
+### IDE - programmation avec un éditeur/compilateur/aide à la synthaxe
