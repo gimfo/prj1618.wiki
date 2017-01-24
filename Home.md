@@ -1,18 +1,22 @@
 # WIKI Projet GIM 2016 - 2018
 ## Structure du projet arborescente
-* Groupe -> 2 groupes de TP travaillent sur le projet.
-* Equipe -> consitutuée de 2 binômes.
+* Groupe -> 2 groupes de TP travaillent sur le projet (de 1 à 2)
+* Equipe -> constituée de 2 binômes ( de 1 à 9)
 * Binôme -> 2 personnes dans chaque binôme.
-
+Chaque personne à un numéro de 01 à 20
 Une tâche, une action, un document est affecté soit à une personne, un binôme, une équipe, ou à un groupe.
 
 ## Arborescence des centres de coûts et d'activités
-1111 désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1
-1000 désignera une tâche, un document établi avec la collaboration de l'ensemble des personnes du groupe
-0000 concerne l'ensemble des groupes. C'est à ce niveau que l'enseignant pourra diffuser des informations à l'ensemble des étudiants.
+111-01 désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1
+100-00 désignera le groupe 1, c'est à dire l'ensemble des personnes du groupe 1, l'ensemble des binômes du groupe 1, l'ensemble des équipes du groupe 1.
+000-00 concerne l'ensemble des groupes. C'est à ce niveau que l'enseignant pourra diffuser des informations à l'ensemble des étudiants.
 Cette nomenclature sera reprise dans la GMAO afin de gérer des centres de coût à chaque niveau souhaité. Le langage utilisé par la GMAO permettra donc à chaque intervenant (personne physique/agent de maintenance) d'intervenir sur des équipements qui vont identifier les ressources matérielles utilisées pour les projets.
 
-### Exemple
-Le département met 9 kits rapsberry composés de 8 cartes raspberry 3, 8 alimentations. Ces kits seront rattachés au niveau groupe à raison de 4 exemplaires chacun. Nous avons deux possibilités : 
+### Exemples
+Le département met 9 kits rapsberry composés de 8 cartes raspberry 3, 8 alimentations, 6. Ces kits seront rattachés au niveau du groupe à raison de 4 exemplaires chacun. Chaque kit sera codé comme appartenant au département et affecté à l'un des deux groupes. Le groupe sera donc responsable de la gestion des kits avec des règles du genre 1 kit max par binôme, 2 max par équipe. On pourrait aussi affecter 5 kits à chaque équipe et laisser les 3 autres en circulation libre, charge à chaque équipe de gérer son kit avec ses binômes. Un binôme pourrait alors solliciter le prêt d'un kit en fonction des besoins.
+Pour travailler avec un kit, il faut une carte SD (de 1 à 9) avec un système raspbian installé, chaque binôme disposera donc de sa carte et devra travailler exclusivement avec sa carte SD (le code ici sera donc simple et aura une structure 
+Les kits sont affectés au niveau des groupes
+
+
 10 cartes SD seront affectées à chaque binôme  
 
