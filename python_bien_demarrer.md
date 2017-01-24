@@ -1,8 +1,7 @@
-BIEN DÉMARRER AVEC PYTHON
-GNU/Linux Magazine n° 122 | décembre 2009 | Olivier Delhomme 
-Creative Commons	
-Administration réseau Administration système Web
-Je n'ai découvert Python que cet été. Je n'osais pas m'y mettre. J'avais peur d'y passer beaucoup de temps pour un résultat que je ne pensais pas garanti. J'ai finalement sauté le pas et commencé à écrire un script assez évolué dès les premiers jours d'apprentissage. J'ai découvert un certain nombre de fonctionnalités du langage qui me plaisent particulièrement et qui n'existent dans aucun autre langage que je connais. Je me propose de vous faire partager mon expérience de cet apprentissage au travers de cet article que j'ai écris pour ceux d'entre vous qui ont déjà une expérience de la programmation.
+# BIEN DÉMARRER AVEC PYTHON
+> GNU/Linux Magazine n° 122 | décembre 2009 | Olivier Delhomme. Creative Commons	
+> Administration réseau Administration système Web
+
 # 1. LE LANGAGE
 ## 1.1 VERSION
 Python, malgré son âge (il est né au milieu des années 80) est toujours en mouvement. De nombreuses fonctionnalités très utiles lui sont ajoutées a chaque nouvelle version. C'est une très bonne chose, mais il faut se méfier un peu plus qu'à l'accoutumée. En effet, avant d'écrire un programme, renseignez-vous sur le numéro de version de Python de la plate-forme cible (sur laquelle votre programme va tourner). Certains modules ou certaines définitions du langage n'apparaissent que dans une version donnée. Exemples : le module hashlib apparaît dans la version 2.5 ; multiprocessing apparaît dans la version 2.6 ; la clause « with » fait son entrée dans la version 2.5 (il y a bien d'autres exemples). Inutile d'utiliser ces modules ou cette clause si vous n'avez accès qu'à une version 2.4 ou antérieure.
