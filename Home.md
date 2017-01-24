@@ -1,11 +1,14 @@
 # WIKI Projet GIM 2016 - 2018
 ## Structure du projet arborescente
-* Groupe -> 2 groupes de TP travaillent sur le projet (de 1 à 2)
-* Equipe -> constituée de 2 binômes ( de 1 à 9)
-* Binôme -> 2 personnes dans chaque binôme.
-Chaque personne à un numéro de 01 à 20
+* Groupe (G) -> 2 groupes de TP travaillent sur le projet (de 1 à 2)
+* Equipe (E) -> constituée de 2 binômes ( de 1 à 9)
+* Binôme (B) -> 2 personnes dans chaque binôme.
+Chaque personne P à un numéro de 01 à 20
 Une tâche, une action, un document est affecté soit à une personne, un binôme, une équipe, ou à un groupe.
-
+## Propriétaire du matériel
+D pour département GIM
+F pour Franck OURION
+P pour désigner un étudiant, Pxx avec xx comme n° de personne pour désigner une personne
 ## Arborescence des centres de coûts et d'activités
 111-01 désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1
 100-00 désignera le groupe 1, c'est à dire l'ensemble des personnes du groupe 1, l'ensemble des binômes du groupe 1, l'ensemble des équipes du groupe 1.
@@ -14,9 +17,9 @@ Cette nomenclature sera reprise dans la GMAO afin de gérer des centres de coût
 
 ### Exemples
 Le département met 9 kits rapsberry composés de 8 cartes raspberry 3, 8 alimentations, 6. Ces kits seront rattachés au niveau du groupe à raison de 4 exemplaires chacun. Chaque kit sera codé comme appartenant au département et affecté à l'un des deux groupes. Le groupe sera donc responsable de la gestion des kits avec des règles du genre 1 kit max par binôme, 2 max par équipe. On pourrait aussi affecter 5 kits à chaque équipe et laisser les 3 autres en circulation libre, charge à chaque équipe de gérer son kit avec ses binômes. Un binôme pourrait alors solliciter le prêt d'un kit en fonction des besoins.
-Pour travailler avec un kit, il faut une carte SD (de 1 à 9) avec un système raspbian installé, chaque binôme disposera donc de sa carte et devra travailler exclusivement avec sa carte SD (le code ici sera donc simple et aura une structure 
-Les kits sont affectés au niveau des groupes
+Pour travailler avec un kit, il faut une carte SD (de 1 à 9 sous la propriété de l'IUT) avec un système raspbian installé, chaque binôme disposera donc de sa carte et devra travailler exclusivement avec sa carte SD (le code ici sera donc simple et aura une structure de type BP, le code serait donc D-B3-SD-1 explicitant Département-Binôme N°3-carte SD n°1. Si le binôme veut expérimenter une deuxième carte, alors, il pourra la coder P-B3-SD-2 ou P01-B3-SD-2 pour savoir à qui elle appartient.
 
 
-10 cartes SD seront affectées à chaque binôme  
+
+  
 
