@@ -12,7 +12,9 @@ Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
 > Un écran permet de définir les paramètres de configuration de la carte. Par défaut, j'ai activé tout ce qui est nécessaire pour que l'on puisse travailler dans de bonnes conditions. Il faudra bien sûr que vous approfondissiez un peu ces paramétrages pour avoir une base de recherche sur SSH, I2C, SPI, etc.
 > Dans l'immédiat, il faut changer le nom de machine _hostname_
 
-* Sélectionner le point 7. Advanced options, puis le point A2. hostname
+* Sélectionner le point 7. Advanced options, puis le point A2. hostname. Saisir B2 si votre numéro de binôme est le 2
+
+Une fois validé, vous pouvez sortir de l'écran de configuration
 
 
 
