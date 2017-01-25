@@ -1,4 +1,4 @@
-### GIT - Prio 1 - Gestion de code 
+### GIT - Prio 2 - Gestion de code 
 
 Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/introduction-versioning-git/)
 
@@ -13,5 +13,5 @@ OpenClassroom - [Démarrez un projet Python](https://openclassrooms.com/courses/
 OpenClassroom - [Apprenez à programmer en python](https://openclassrooms.com/courses/apprenez-a-programmer-en-python)
 
 
-### Site WEB Statique Jekyll
+### Site WEB Statique Jekyll - Prio 3
 [Lien tutoriel](http://pierrebaron.fr/blog/jekyll-site-part1)
