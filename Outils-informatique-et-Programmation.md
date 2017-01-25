@@ -4,7 +4,7 @@ Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/int
 
 ### Fritzing - Prio 1 - Conception de schéma électronique IOT
 
-[Fitzing et Sense](htpp://comaintfo.fr/0B_/0000-fritzing_sense.pdf)
+[Fitzing et Sense](http://comaintfo.fr/0B_/0000-fritzing_sense.pdf)
 
 ### Geany - IDE - Prio 1 - Programmation avec un éditeur/compilateur/aide à la synthaxe
 [Version portable](https://www.geany.org/Download/ThirdPartyPackages#portableWindowsPortableApps)
