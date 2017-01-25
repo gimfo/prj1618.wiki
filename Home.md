@@ -12,7 +12,7 @@
 ## Propriétaire du matériel
 * 000-00 pour département GIM
 * 300-00 pour Franck OURION
-* Pxx pour désigner un étudiant avec un xx comme n° de personne pour désigner une personne
+* yyy-xx pour désigner un étudiant avec **yyy** les 3 codes désignant le groupe, l'équipe, le binôme, **xx** comme n° de personne pour désigner une personne
  
 ## Arborescence des centres de coûts et d'activités
 **111-01** désignera la première personne du binôme n°1 de l'équipe 1 du groupe 1. On pourrait simplifier par P01 si on sait retrouver par ailleurs l'appartenance de la personne 1 à son n° de binôme, le n° de binôme à son n° d'équipe, et l'équipe à son n° de groupe.
