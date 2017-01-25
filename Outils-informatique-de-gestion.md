@@ -1,10 +1,10 @@
-### GIT
+### GIT - Prio 1 - Gestion de code 
 
-Gestion de code --> Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/introduction-versioning-git/)
+Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/introduction-versioning-git/)
 
-### Fritzing - Conception de schéma électronique IOT
-
-### Geany - IDE - programmation avec un éditeur/compilateur/aide à la synthaxe
+### Fritzing - Prio 1 - Conception de schéma électronique IOT
+cf 
+### Geany - IDE - Prio 1 - Programmation avec un éditeur/compilateur/aide à la synthaxe
 
 ### Site WEB Statique Jekyll
 [Lien tutoriel](http://pierrebaron.fr/blog/jekyll-site-part1)
