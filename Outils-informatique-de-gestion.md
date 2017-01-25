@@ -6,5 +6,11 @@ Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/int
 cf 
 ### Geany - IDE - Prio 1 - Programmation avec un éditeur/compilateur/aide à la synthaxe
 [Version portable](https://www.geany.org/Download/ThirdPartyPackages#portableWindowsPortableApps)
+
+OpenClassroom - [Démarrez un projet Python](https://openclassrooms.com/courses/demarrez-votre-projet-avec-python/pourquoi-apprendre-python)
+
+OpenClassroom - [Apprenez à programmer en python](https://openclassrooms.com/courses/apprenez-a-programmer-en-python)
+
+Dans la page Geany Portable for Windows (portableapps.com), lancer le téléchargement du fichier exe nommé
 ### Site WEB Statique Jekyll
 [Lien tutoriel](http://pierrebaron.fr/blog/jekyll-site-part1)
