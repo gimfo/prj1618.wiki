@@ -5,7 +5,7 @@ Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
 
 > pi@binmod est votre invite de commande.  
 
-Vous allez saisir la commande suivante  
+* Vous allez saisir la commande suivante  
 
 `sudo raspi-config`
 
