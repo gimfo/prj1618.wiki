@@ -1,5 +1,16 @@
 # Système d'exploitation
-## Raspbian - Installation Raspberry
+Je dispose d'une carte SD modèle qui dispose déjà du système raspbian 8 jessie. Vous débuterez avec un clone de cette carte. Son _hostname_ est **binmod** et vous devrez le changer par Bx avec x à remplacer par n° de binôme. La procédure avec une carte SD vierge n'est donc pas urgente.
+Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
+* Ouvrir un terminal de commande (icône avec une petite fenêtre sur fond noir avec le symbole >_)
+> pi@binmod est votre invite de commande.
+Vous allez saisir la commande suivante
+`sudo raspi-config`
+
+
+
+
+
+## Raspbian - Installation Raspberry avec une carte SD vierge
 ### Ressources logicielles nécessaires : 
 * Formater une carte SD -> [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/) 
 * Graver une image système sur la carte SD -> [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) 
