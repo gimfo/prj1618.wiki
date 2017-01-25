@@ -4,7 +4,7 @@ Introduction à Git -->[Lien site Raspbian-France](http://raspbian-france.fr/int
 
 ### Fritzing - Prio 1 - Conception de schéma électronique IOT
 Télécharger le document [Fritzing et Supplément SenseHat en fin de document](htpp://comaintfo.fr/0B_/0000-fritzing_sense.pdf)
-
+[Fitzing et Sense](htpp://comaintfo.fr/0B_/0000-fritzing_sense.pdf)
 ### Geany - IDE - Prio 1 - Programmation avec un éditeur/compilateur/aide à la synthaxe
 [Version portable](https://www.geany.org/Download/ThirdPartyPackages#portableWindowsPortableApps)
 > Dans la page Geany Portable for Windows (portableapps.com), lancer le téléchargement du fichier exe nommé, puis exécutez le en sélectionnant le dossier dans lequel il va se trouver. Ce dossier peut - être situé dans une clé USB.
