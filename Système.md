@@ -1,9 +1,9 @@
 # Système d'exploitation
 Je dispose d'une carte SD modèle qui dispose déjà du système raspbian 8 jessie. Vous débuterez avec un clone de cette carte. Son _hostname_ est **binmod** et vous devrez le changer par Bx avec x à remplacer par n° de binôme. La procédure avec une carte SD vierge n'est donc pas urgente.
 Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
-* Ouvrir un terminal de commande (icône avec une petite fenêtre sur fond noir avec le symbole >_)
-> pi@binmod est votre invite de commande.
-Vous allez saisir la commande suivante
+* Ouvrir un terminal de commande (icône avec une petite fenêtre sur fond noir avec le symbole >_)  
+> pi@binmod est votre invite de commande.  
+Vous allez saisir la commande suivante  
 `sudo raspi-config`
 
 
