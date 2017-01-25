@@ -5,4 +5,6 @@ Autoriser
 
 Pour RealVNC, je ne vois pas de solutions portables sans installation : [site Real VNC](https://www.realvnc.com/download/vnc/)
 
-Idem pour python
+Python : [Python 3.6](https://www.python.org/downloads/)
+
+IDE Arduino 1.8 [Site](https://www.arduino.cc/en/Main/Software)
