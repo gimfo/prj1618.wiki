@@ -31,7 +31,6 @@ Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
 
 Rendre le démarrage automatique de VNC server : `sudo systemctl enable vncserver-x11-serviced.service`
 
-## Linux Debian
-Lien : [Installer Debian pas à pas](https://wiki.debian-fr.xyz/Installer_Debian_pas-%C3%A0-pas)
+## Linux Debian - Prio 4 (sauf si vous voulez un linux sur un PC)
 
-[[Outils informatique de gestion|Outils informatique de gestion]]
+Lien : [Installer Debian pas à pas](https://wiki.debian-fr.xyz/Installer_Debian_pas-%C3%A0-pas)
