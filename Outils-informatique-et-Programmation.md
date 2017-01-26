@@ -17,6 +17,6 @@ OpenClassroom - [Démarrez un projet Python](https://openclassrooms.com/courses/
 
 OpenClassroom - [Apprenez à programmer en python](https://openclassrooms.com/courses/apprenez-a-programmer-en-python)
 
-
+Developpez.com --> [Apprendre à programmer en python 3](http://python.developpez.com/cours/apprendre-python3/)
 ### Site WEB Statique Jekyll - Prio 3
 [Lien tutoriel](http://pierrebaron.fr/blog/jekyll-site-part1)
