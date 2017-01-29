@@ -20,6 +20,8 @@ OpenClassroom - [Apprenez à programmer en python](https://openclassrooms.com/co
 Developpez.com --> [Apprendre à programmer en python 3](http://python.developpez.com/cours/apprendre-python3/)
 
 Developpez.com --> [Python - Débutant à expert](http://python.developpez.com/cours/DiveIntoPython/php/frdiveintopython/index.php)
+
+Liens : [Python en bref - Developpez.com](http://deusyss.developpez.com/tutoriels/Python/python-en-bref/) - 
 ### Site WEB Statique Jekyll - Prio 3
 
 [Lien tutoriel](http://pierrebaron.fr/blog/jekyll-site-part1)
