@@ -1,2 +1,11 @@
 # SenseHAT
 Pour démarrer avec le [SenseHat](https://www.raspberrypi.org/learning/getting-started-with-the-sense-hat/worksheet/) en python
+
+## tutoriels en python
+OpenClassroom - [Démarrez un projet Python](https://openclassrooms.com/courses/demarrez-votre-projet-avec-python/pourquoi-apprendre-python)
+
+OpenClassroom - [Apprenez à programmer en python](https://openclassrooms.com/courses/apprenez-a-programmer-en-python)
+
+Developpez.com --> [Apprendre à programmer en python 3](http://python.developpez.com/cours/apprendre-python3/)
+
+Developpez.com --> [Python - Débutant à expert](http://python.developpez.com/cours/DiveIntoPython/php/frdiveintopython/index.php)
