@@ -1,4 +1,5 @@
 # Suite première installation (carte sd binmod)
+## Installation des modules senseHAT et des utilitaires python
 ```
 sudo apt-get install sense-hat python-psutil
 ```
