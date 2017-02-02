@@ -7,7 +7,9 @@ Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
 
 * Vous allez saisir la commande suivante  
 
-```sudo raspi-config```
+```
+sudo raspi-config
+```
 
 > Un écran permet de définir les paramètres de configuration de la carte. Par défaut, j'ai activé tout ce qui est nécessaire pour que l'on puisse travailler dans de bonnes conditions. Il faudra bien sûr que vous approfondissiez un peu ces paramétrages pour avoir une base de recherche sur SSH, I2C, SPI, etc.
 > Dans l'immédiat, il faut changer le nom de machine _hostname_
@@ -19,7 +21,7 @@ Une fois validé, vous pouvez sortir de l'écran de configuration
 
 
 
-## Raspbian - Installation Raspberry avec une carte SD vierge
+## Raspbian - Installation Raspberry en partant d'une carte SD vierge
 ### Ressources logicielles nécessaires : 
 * Formater une carte SD -> [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/) 
 * Graver une image système sur la carte SD -> [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) 
@@ -31,7 +33,10 @@ Une fois validé, vous pouvez sortir de l'écran de configuration
 * Créez une carte SD Raspbian pour votre Raspberry Pi depuis Windows --> [Lien Site Raspbian-France](http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
 * Installer Raspbian, premier démarrage et configuration --> [Lien](http://raspbian-france.fr/installer-raspbian-premier-demarrage-configuration/)
 
-Rendre le démarrage automatique de VNC server : `sudo systemctl enable vncserver-x11-serviced.service`
+Rendre le démarrage automatique de VNC server : 
+```
+sudo systemctl enable vncserver-x11-serviced.service
+```
 
 ## Linux Debian - Prio 4 (sauf si vous voulez un linux sur un PC)
 
