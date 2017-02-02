@@ -7,7 +7,7 @@ Pour modifier le hostname de votre carte, suivez les étapes ci-dessous
 
 * Vous allez saisir la commande suivante  
 
-`sudo raspi-config`
+```sudo raspi-config```
 
 > Un écran permet de définir les paramètres de configuration de la carte. Par défaut, j'ai activé tout ce qui est nécessaire pour que l'on puisse travailler dans de bonnes conditions. Il faudra bien sûr que vous approfondissiez un peu ces paramétrages pour avoir une base de recherche sur SSH, I2C, SPI, etc.
 > Dans l'immédiat, il faut changer le nom de machine _hostname_
