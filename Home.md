@@ -36,8 +36,8 @@ Ces kits seront rattachés au niveau du groupe à raison de 4 exemplaires chacun
 ### Carte Raspberry SenseHat - Shield Arduino
 
 Ces cartes seront aussi rattachées au  niveau du groupe de façon à pouvoir travailler avec le minimum de câblage puisque ce type de carte (appelées HAT pour le raspberry ou SHIELD pour l'arduino)
-Cartes SenseHAT --> 7 exemplaires
-Cartes Prototypes --> 5 exemplaires (1 par équipe) --> Seront utilisés plus tard dans le projet
+* Cartes SenseHAT --> 7 exemplaires
+* Cartes Prototypes --> 5 exemplaires (1 par équipe) --> Seront utilisés plus tard dans le projet
 
 
 
