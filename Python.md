@@ -13,6 +13,8 @@ Developpez.com --> [Apprendre à programmer en python 3](http://python.developpe
 
 Developpez.com --> [Python - Débutant à expert](http://python.developpez.com/cours/DiveIntoPython/php/frdiveintopython/index.php)
 
+Développement [Python sur le WEB](https://trinket.io/python)
+
 ## Communication WIFI
 ### Raspberry - Serveur Python + ESP8266 (WIFI ARDUINO) + MQQT
 [Site RandommerTutorials](https://randomnerdtutorials.com/raspberry-pi-publishing-mqtt-messages-to-esp8266/)
