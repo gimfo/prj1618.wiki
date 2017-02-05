@@ -15,3 +15,6 @@ Developpez.com --> [Python - Débutant à expert](http://python.developpez.com/c
 
 ## Raspberry - Serveur Python + ESP8266 (WIFI ARDUINO) + MQQT
 [Lien](https://randomnerdtutorials.com/raspberry-pi-publishing-mqtt-messages-to-esp8266/)
+
+## Programmation WIFI ESP8266 en micropython
+[Lien](https://github.com/gimfo/prj1618)
