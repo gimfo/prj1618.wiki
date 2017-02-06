@@ -1,5 +1,5 @@
 # SenseHAT
-Pour démarrer avec le [SenseHat](https://www.raspberrypi.org/learning/getting-started-with-the-sense-hat/worksheet/) en python ou encore, la liste complète de toutes les fonctionnalités [fonctionnalités](http://pythonhosted.org/sense-hat) 
+Pour démarrer avec le [SenseHat](https://www.raspberrypi.org/learning/getting-started-with-the-sense-hat/worksheet/) en python ou encore, la liste complète de toutes les [fonctionnalités](http://pythonhosted.org/sense-hat) 
 
 Fondation [AstroPi](https://astro-pi.org/) 
 
