@@ -1,3 +1,7 @@
+# 10/2/2017 
+[source](https://nodered.org/docs/hardware/raspberrypi)
+`bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)`
+
 # Source
 [Source - Intallation node-js](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/) utilisée pour les étapes ci-dessous
 ## Pour Samba
