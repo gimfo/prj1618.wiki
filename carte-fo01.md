@@ -3,7 +3,6 @@
 Pour mettre à jour nodejs et node-red : 
 `bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)`
 
-
 ```
 sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/nodered.service -O /lib/systemd/system/nodered.service
 sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/node-red-start -O /usr/bin/node-red-start
@@ -12,6 +11,9 @@ sudo chmod +x /usr/bin/node-red-st*
 sudo systemctl daemon-reload
 ```
 Pour lancer node-red au démarrage : `sudoc systemctl enable nodered.service`
+
+[Installation de Firefox ESR]( sudo apt-get install firefox-esr )
+
 
 # Source
 [Source - Intallation node-js](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/) utilisée pour les étapes ci-dessous
