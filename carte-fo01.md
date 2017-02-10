@@ -13,7 +13,8 @@ sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master
 sudo chmod +x /usr/bin/node-red-st*
 sudo systemctl daemon-reload
 ```
-Accéder au GPIO : ``sudo apt-get update && sudo apt-get install python-rpi.gpio``
+Accéder au GPIO : ``` sudo apt-get update && sudo apt-get install python-rpi.gpio```
+
 
 Pour lancer node-red au démarrage : `sudoc systemctl enable nodered.service`
 
