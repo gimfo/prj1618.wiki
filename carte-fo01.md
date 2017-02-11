@@ -6,17 +6,29 @@ Pour mettre à jour nodejs et node-red :
 ```
 sudo bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered
 ```
-Installation de node-red-admin : `sudo npm install -g node-red-admin`
-Accéder au GPIO : 
 
-sudo apt-get update && sudo apt-get install python-rpi.gpio
+Installation de node-red-admin : `sudo npm install -g node-red-admin`
+
+Accéder au GPIO : `sudo apt-get update && sudo apt-get install python-rpi.gpio`
 
 désintaller node-red-ui
 
+## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
+
+sudo /etc/init.d/mosquitto stop 
+sudo apt-get --purge remove mosquitto mosquitto-clients python-mosquitto
+wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
+sudo apt-key add mosquitto-repo.gpg.key
+cd /etc/apt/sources.list.d/
+# ancienne version de RASPBIAN : sudo wget http://repo.mosquitto.org/debian/mosquitto-wheezy.list
+sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
+apt-get update
+apt-cache search mosquitto
+apt-get install mosquitto
 
 
 ## Vérifications
-
+status de mosquitto : `sudo /etc/init.d/mosquitto status`
 lister les ports ouverts : `netstat -uta`
 
 
