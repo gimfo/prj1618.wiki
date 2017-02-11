@@ -18,7 +18,7 @@ désintaller node-red-ui :
 cd ~/.node-red
 sudo npm uninstall node-red-contrib-ui
 ```
-
+Installation de dashboard : `sudo npm i node-red-dashboard`
 
 ## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
 
