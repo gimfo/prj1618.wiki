@@ -1,11 +1,27 @@
-# 10/2/2017 
+# 11/2/2017 
 [source](https://nodered.org/docs/hardware/raspberrypi)
 
 Pour mettre à jour nodejs et node-red : 
 
 ```
-bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered
+sudo bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered
 ```
+Installation de node-red-admin : `sudo npm install -g node-red-admin`
+Accéder au GPIO : 
+
+sudo apt-get update && sudo apt-get install python-rpi.gpio
+
+désintaller node-red-ui
+
+
+
+## Vérifications
+
+lister les ports ouverts : `netstat -uta`
+
+
+
+# non sûr
 ```
 sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/nodered.service -O /lib/systemd/system/nodered.service
 sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/node-red-start -O /usr/bin/node-red-start
@@ -13,11 +29,6 @@ sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master
 sudo chmod +x /usr/bin/node-red-st*
 sudo systemctl daemon-reload
 
-```
-Accéder au GPIO : 
-
-``` 
-sudo apt-get update && sudo apt-get install python-rpi.gpio
 ```
 
 
