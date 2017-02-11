@@ -15,6 +15,7 @@ désintaller node-red-ui
 
 ## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
 
+```
 sudo /etc/init.d/mosquitto stop 
 sudo apt-get --purge remove mosquitto mosquitto-clients python-mosquitto
 wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
@@ -25,7 +26,7 @@ sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
 apt-get update
 apt-cache search mosquitto
 apt-get install mosquitto
-
+```
 
 ## Vérifications
 status de mosquitto : `sudo /etc/init.d/mosquitto status`
