@@ -11,7 +11,14 @@ Installation de node-red-admin : `sudo npm install -g node-red-admin`
 
 Accéder au GPIO : `sudo apt-get update && sudo apt-get install python-rpi.gpio`
 
-désintaller node-red-ui
+Installer MQTT : `sudo apt-get install mosquitto mosquitto-clients python-mosquitto`
+
+désintaller node-red-ui : 
+```
+cd ~/.node-red
+sudo npm uninstall node-red-contrib-ui
+```
+
 
 ## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
 
