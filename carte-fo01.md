@@ -29,7 +29,9 @@ apt-get install mosquitto
 ```
 
 ## Vérifications
+
 status de mosquitto : `sudo /etc/init.d/mosquitto status`
+
 lister les ports ouverts : `netstat -uta`
 
 
