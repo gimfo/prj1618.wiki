@@ -1,7 +1,7 @@
 # 11/2/2017 
 [source](https://nodered.org/docs/hardware/raspberrypi)
 
-Pour mettre à jour nodejs et node-red : 
+Pour mettre à jour le Pi3 avec nodejs et node-red avec les dernières versions : 
 
 ```
 sudo bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered
@@ -13,7 +13,7 @@ Accéder au GPIO : `sudo apt-get update && sudo apt-get install python-rpi.gpio`
 
 Installer MQTT : `sudo apt-get install mosquitto mosquitto-clients python-mosquitto`
 
-désintaller node-red-ui : 
+désintaller node-red-ui (afin de disposer de l'ui dashboard à installer après avoir désinstallé node-red-ui : 
 ```
 cd ~/.node-red
 sudo npm uninstall node-red-contrib-ui
@@ -35,38 +35,12 @@ apt-cache search mosquitto
 apt-get install mosquitto
 ```
 
-## Vérifications
+## Vérifications à faire pour vérifier que tout se passe bien
 
 status de mosquitto : `sudo /etc/init.d/mosquitto status`
 
 lister les ports ouverts : `netstat -uta`
 
+### Pour lancer node-red au démarrage : 
 
-
-# non sûr
-```
-sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/nodered.service -O /lib/systemd/system/nodered.service
-sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/node-red-start -O /usr/bin/node-red-start
-sudo wget https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/node-red-stop -O /usr/bin/node-red-stop
-sudo chmod +x /usr/bin/node-red-st*
-sudo systemctl daemon-reload
-
-```
-
-
-Pour lancer node-red au démarrage : `sudoc systemctl enable nodered.service`
-
-[Installation de Firefox ESR]( sudo apt-get install firefox-esr )
-
-
-# Source
-[Source - Intallation node-js](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/) utilisée pour les étapes ci-dessous
-## Pour Samba
-sudo apt install -y samba
-
-### Pour nodejs
-uname -m
-curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
-sudo apt install nodejs
-
-sudo npm install 
+```sudoc systemctl enable nodered.service```
