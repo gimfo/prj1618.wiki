@@ -1,10 +1,4 @@
-# Suite première installation (carte sd binmod)
-## Installation des modules senseHAT et des utilitaires python
-```
-sudo apt-get install sense-hat python-psutil
-```
-## Problèmes d'affichage
-Selon que le raspberry soit connecté à un écran ou non, de type HDMI, DVI, VGA, il peut être nécessaire d'ajuster des paramètres dans le fichier [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt.md)
+
 
 
 # Désinstaller les fichier _superflus_
