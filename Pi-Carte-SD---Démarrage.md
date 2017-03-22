@@ -17,9 +17,15 @@ sudo raspi-config
 * Sélectionner le point 7. Advanced options, puis le point A2. hostname. Saisir B2 si votre numéro de binôme est le 2
 
 Une fois validé, vous pouvez sortir de l'écran de configuration
+# Suite première installation (vous disposez de votre carte sd pour chaque binôme (on l'appellera binmod)
+## Installation des modules senseHAT et des utilitaires python
+```
+sudo apt-get install sense-hat python-psutil
+```
+## Problèmes d'affichage
+Selon que le raspberry soit connecté à un écran ou non, de type HDMI, DVI, VGA, il peut être nécessaire d'ajuster des paramètres dans le fichier [config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt.md)
 
-
-
+## Continuer l'installation avec des éléments ciblés et testés (voir carte SD fo01)
 
 ## Raspbian - Installation Raspberry en partant d'une carte SD vierge
 ### Ressources logicielles nécessaires : 
