@@ -1,3 +1,8 @@
+# Précisions sur les cartes UNO avec chipset CH340G
+
+[Lien à consulter pour télécharger deux drivers optionnels](http://www.microcontrols.org/arduino-uno-clone-ch340-ch341-chipset-usb-drivers/)
+
+# Liens importants
 [Générateur de code Arduino](http://www.mon-club-elec.fr/pmwiki_generateur_code/pmwiki.php?n=Main.HomePage) -> Utile pour apprendre les fonctions essentielles au codage 
 
 Site OpenClassRoom --> [Bien débuter avec l'arduino](https://openclassrooms.com/courses/programmez-vos-premiers-montages-avec-arduino?status=published)
