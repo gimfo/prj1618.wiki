@@ -4,7 +4,9 @@
 Pour mettre à jour le Pi3 avec nodejs et node-red avec les dernières versions : 
 
 ```
-bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)```
+bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)
+
+```
 
 Installation de node-red-admin : `sudo npm install -g node-red-admin`
 
