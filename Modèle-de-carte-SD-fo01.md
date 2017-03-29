@@ -30,8 +30,11 @@ Installation de bigtimer (on est supposé être encore dans le dossier node-red 
 
 sudo apt-get install arduino
 
-Connectez l'arduino
+Connectez l'arduino, lancez l'ide à partir du menu programmation. Faire un test avec un exemple
 
+Pour la communication entre arduino et node-red : `sudo npm install node-red-node-arduino`
+
+Pour communiquer avec la liaison série : `sudo npm install node-red-contrib-gpio`
 
 ## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
 
