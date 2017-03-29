@@ -2,7 +2,7 @@
  
 [source](https://nodered.org/docs/hardware/raspberrypi)
 
-Pour mettre à jour le Pi3 avec nodejs et node-red avec les dernières versions : 
+## Pour mettre à jour le Pi3 avec nodejs et node-red avec les dernières versions : 
 
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)
@@ -25,6 +25,12 @@ sudo npm uninstall node-red-contrib-ui
 Installation de dashboard : `sudo npm i node-red-dashboard`
 
 Installation de bigtimer (on est supposé être encore dans le dossier node-red : `sudo npm install node-red-contrib-bigtimer`
+
+## Communication Arduino - Pi3 et Node-rd
+
+sudo apt-get install arduino
+
+Connectez l'arduino
 
 
 ## Compatibilité WIFI avec l'ESP8266 : mettre à jour les paquets
