@@ -28,7 +28,7 @@ Installation de bigtimer (on est supposé être encore dans le dossier node-red 
 
 ## Communication Arduino - Pi3 et Node-rd
 
-sudo apt-get install arduino
+Installation de l'IDE arduino : `sudo apt-get install arduino`
 
 Connectez l'arduino, lancez l'ide à partir du menu programmation. Faire un test avec un exemple
 
@@ -57,6 +57,4 @@ status de mosquitto : `sudo /etc/init.d/mosquitto status`
 
 lister les ports ouverts : `netstat -uta`
 
-### Pour lancer node-red au démarrage : 
 
-```sudoc systemctl enable nodered.service```
