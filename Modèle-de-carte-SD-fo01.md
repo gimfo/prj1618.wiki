@@ -22,11 +22,11 @@ désintaller node-red-ui (afin de disposer de l'ui dashboard à installer après
 cd ~/.node-red
 sudo npm uninstall node-red-contrib-ui
 ```
-Installation de dashboard : `sudo npm i node-red-dashboard`
+Installation de dashboard : `sudo npm i node-red-dashboard` (toujours dans le dossier node-red)
 
 Installation de bigtimer (on est supposé être encore dans le dossier node-red : `sudo npm install node-red-contrib-bigtimer`
 
-## Communication Arduino - Pi3 et Node-rd
+## Communication Arduino - Pi3 et Node-red
 
 Installation de l'IDE arduino : `sudo apt-get install arduino`
 
