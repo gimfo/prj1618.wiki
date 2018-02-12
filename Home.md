@@ -1,6 +1,6 @@
 MAJ 30 Mars 2017
 
-[Tutos à télécharger vite](https://filex.univ-lorraine.fr/get?k=de8JN1c59DgyaqyfPA7)
+[Tutos à télécharger vite](https://filex.univ-lorraine.fr/get?k=de8JN1c59DgyaqyfPA7)  --> périmé
 
 
 # WIKI Projet GIM 2016 - 2018
